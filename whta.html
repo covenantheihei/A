@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Online Education Platform</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6fa; }
+        header { background: #2d6cdf; color: #fff; padding: 20px 0; text-align: center; }
+        nav { background: #224a9c; padding: 10px 0; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .container { max-width: 1000px; margin: 30px auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+        h1, h2 { margin-top: 0; }
+        .courses { display: flex; gap: 20px; flex-wrap: wrap; }
+        .course-card { background: #f0f4ff; padding: 20px; border-radius: 6px; flex: 1 1 250px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+        .course-card h3 { margin-top: 0; }
+        footer { background: #2d6cdf; color: #fff; text-align: center; padding: 15px 0; margin-top: 40px; }
+        @media (max-width: 700px) {
+            .courses { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>EduLearn</h1>
+        <p>Your Gateway to Quality Online Education</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="container">
+        <h2>Featured Courses</h2>
+        <div class="courses">
+            <div class="course-card">
+                <h3>Introduction to Programming</h3>
+                <p>Learn the basics of programming using Python. No prior experience required.</p>
+            </div>
+            <div class="course-card">
+                <h3>Web Development</h3>
+                <p>Build modern websites with HTML, CSS, and JavaScript. Hands-on projects included.</p>
+            </div>
+            <div class="course-card">
+                <h3>Mathematics for Everyone</h3>
+                <p>Strengthen your math skills from algebra to calculus with interactive lessons.</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 EduLearn. All rights reserved.
+    </footer>
+</body>
+</html>
